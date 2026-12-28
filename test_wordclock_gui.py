@@ -1,13 +1,11 @@
 import sys
 from PySide6.QtWidgets import (QApplication, QMainWindow, QWidget, QVBoxLayout, 
-                               QHBoxLayout, QGridLayout, QLabel, QSlider, QTimeEdit, 
-                               QSpacerItem, QSizePolicy)
+                               QHBoxLayout, QGridLayout, QLabel, QSlider, QTimeEdit)
 from PySide6.QtCore import Qt, QTime
 from PySide6.QtGui import QFont
 
 # Data from wordclock.cpp
 leds_time_it_is = [0, 1, 3, 4, 5]
-leds_minutes = [124, 123, 122, 121]
 
 leds_time_minutes = [
     [101, 100,  99],                                                # UHR
@@ -64,7 +62,6 @@ def get_lit_leds(hour, minute):
         
     tmp_minute = tmp_minute // 5
     tmp_hour = tmp_hour % 12
-    minutessum = minute % 5
     
     if tmp_minute < len(leds_time_minutes):
         lit.extend(leds_time_minutes[tmp_minute])
@@ -75,8 +72,7 @@ def get_lit_leds(hour, minute):
             hour_leds.remove(60)
         lit.extend(hour_leds)
         
-    min_dots = leds_minutes[:minutessum]
-    return lit, min_dots
+    return lit
 
 class WordClockGUI(QMainWindow):
     def __init__(self):
@@ -134,18 +130,6 @@ class WordClockGUI(QMainWindow):
                 
         layout.addLayout(grid_layout)
         
-        # Minute Dots
-        dots_layout = QHBoxLayout()
-        dots_layout.addSpacerItem(QSpacerItem(40, 20, QSizePolicy.Expanding, QSizePolicy.Minimum))
-        self.dot_labels = {}
-        for i in range(4):
-            lbl = QLabel("●")
-            lbl.setFont(QFont("Consolas", 20))
-            self.dot_labels[leds_minutes[i]] = lbl
-            dots_layout.addWidget(lbl)
-        dots_layout.addSpacerItem(QSpacerItem(40, 20, QSizePolicy.Expanding, QSizePolicy.Minimum))
-        layout.addLayout(dots_layout)
-        
         # Initialize time to 00:00
         self._updating = False
         self.slider.setValue(0)
@@ -173,18 +157,11 @@ class WordClockGUI(QMainWindow):
         self._updating = False
         
     def update_leds(self, h, m):
-        lit, dots = get_lit_leds(h, m)
+        lit = get_lit_leds(h, m)
         
         # Update matrix
         for idx, lbl in self.matrix_labels.items():
             if idx in lit:
-                lbl.setStyleSheet("color: #00ff00;")
-            else:
-                lbl.setStyleSheet("color: #333333;")
-                
-        # Update dots
-        for idx, lbl in self.dot_labels.items():
-            if idx in dots:
                 lbl.setStyleSheet("color: #00ff00;")
             else:
                 lbl.setStyleSheet("color: #333333;")
