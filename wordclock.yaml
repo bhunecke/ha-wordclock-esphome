@@ -52,7 +52,7 @@ wifi:
 captive_portal:
 
 external_components:
-  # source: github://bhunecke/ha-wordclock-esphome@feature/esp-idf-migration
+  # source: github://bhunecke/ha-wordclock-esphome@main
   source:
     type: local
     path: components

@@ -55,7 +55,21 @@ void Wordclock::setup() {
   this->effect_.set_time(this->time_);
   this->light_->add_effects({&this->effect_});
   this->effect_.init_internal(this->light_);
-  this->light_->make_call().set_effect("Wordclock Time").perform();
+  this->light_->add_remote_values_listener(this);
+  // The light may already have been restored to "on" before we were set up
+  this->on_light_remote_values_update();
+}
+
+void Wordclock::on_light_remote_values_update() {
+  bool is_on = this->light_->remote_values.is_on();
+  bool turned_on = is_on && !this->was_on_;
+  // Update before performing the call below, as it triggers this listener again
+  this->was_on_ = is_on;
+
+  // Only act on off -> on, so the effect can still be deselected while the light is on
+  if (turned_on && this->light_->get_current_effect_index() == 0) {
+    this->light_->make_call().set_effect("Wordclock Time").perform();
+  }
 }
 
 void Wordclock::on_setled(int number, int red, int blue, int green) {
@@ -71,6 +85,8 @@ void Wordclock::on_setled(int number, int red, int blue, int green) {
 void WordclockEffect::apply(light::AddressableLight &parent, const Color &current_color) {
   if (time_ == nullptr) return;
 
+  parent.all() = Color(0, 0, 0, 0);
+
   auto time = time_->now();
   if (!time.is_valid()) {
     parent[0] = Color(255, 0, 0, 0);
@@ -83,13 +99,8 @@ void WordclockEffect::apply(light::AddressableLight &parent, const Color &curren
 
   int tmp_hour = h % 12;
   int tmp_minute = (m - (m % 5)) / 5;
-  if ((m % 5) >= 25) tmp_hour = (tmp_hour + 1) % 12;
+  if (m >= 25) tmp_hour = (tmp_hour + 1) % 12;
 
-  int n = parent.size();
-  Color off(0, 0, 0, 0);
-  for (int i = 0; i < n; i++) {
-    if (i < 110 || i > 120) parent[i] = off;
-  }
   for (int i = 0; i < 5; i++) {
     parent[leds_time_it_is[i]] = current_color;
   }

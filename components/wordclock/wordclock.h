@@ -19,9 +19,10 @@ class WordclockEffect : public light::AddressableLightEffect {
   int last_log_minute_{-1};
 };
 
-class Wordclock : public Component {
+class Wordclock : public Component, public light::LightRemoteValuesListener {
  public:
   void setup() override;
+  void on_light_remote_values_update() override;
 
   void set_time(time::RealTimeClock *time) { time_ = time; }
   void set_light(light::LightState *light) { light_ = light; }
@@ -32,6 +33,7 @@ class Wordclock : public Component {
   light::LightState *light_{nullptr};
   light::AddressableLight *led_strip_{nullptr};
   WordclockEffect effect_;
+  bool was_on_{false};
 };
 
 }  // namespace wordclock
