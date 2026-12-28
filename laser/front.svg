@@ -1,0 +1,1768 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   id="svg8"
+   version="1.1"
+   viewBox="0 0 300 300"
+   height="300mm"
+   width="300mm"
+   inkscape:version="0.92.0 r15299"
+   sodipodi:docname="WordclockSmall_Font.svg">
+  <defs
+     id="defs2">
+    <marker
+       style="overflow:visible"
+       refY="0"
+       refX="0"
+       orient="auto"
+       id="DistanceX">
+      <path
+         id="path4487"
+         style="stroke:#000000;stroke-width:0.5"
+         d="M 3,-3 -3,3 M 0,-5 V 5"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <pattern
+       y="0"
+       x="0"
+       width="8"
+       patternUnits="userSpaceOnUse"
+       id="Hatch"
+       height="8">
+      <path
+         id="path4490"
+         stroke-width="0.25"
+         stroke="#000000"
+         linecap="square"
+         d="M8 4 l-4,4" />
+      <path
+         id="path4492"
+         stroke-width="0.25"
+         stroke="#000000"
+         linecap="square"
+         d="M6 2 l-4,4" />
+      <path
+         id="path4494"
+         stroke-width="0.25"
+         stroke="#000000"
+         linecap="square"
+         d="M4 0 l-4,4" />
+    </pattern>
+    <symbol
+       id="*MODEL_SPACE" />
+    <symbol
+       id="*PAPER_SPACE" />
+    <path
+       id="a"
+       d="M0 0h24v24H0z" />
+    <path
+       id="a-3"
+       d="M0 0h24v24H0V0z" />
+  </defs>
+  <sodipodi:namedview
+     inkscape:window-maximized="1"
+     inkscape:window-y="-8"
+     inkscape:window-x="-8"
+     inkscape:window-height="1018"
+     inkscape:window-width="1920"
+     showgrid="false"
+     inkscape:current-layer="layer5"
+     inkscape:document-units="mm"
+     inkscape:cy="622.02396"
+     inkscape:cx="336.60213"
+     inkscape:zoom="0.38276389"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base"
+     inkscape:snap-others="false"
+     inkscape:object-nodes="false"
+     inkscape:snap-nodes="false"
+     inkscape:measure-start="380.886,150.88"
+     inkscape:measure-end="361.592,15.8251" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="ICONS"
+     sodipodi:insensitive="true"
+     style="display:inline">
+    <g
+       id="g5498"
+       transform="matrix(0.9,0,0,0.9,10.479182,-11.329699)"
+       style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none">
+      <path
+         id="path4882"
+         d="m 61.351399,276.30765 v -3.175 h 2.116666 v 3.175 h 2.645834 v -4.23333 h 1.5875 l -5.291667,-4.7625 -5.291667,4.7625 h 1.5875 v 4.23333 z"
+         inkscape:connector-curvature="0"
+         style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none" />
+    </g>
+    <g
+       id="g5517"
+       transform="matrix(0.9,0,0,0.9,18.750448,-11.567826)"
+       style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none">
+      <path
+         id="path4935"
+         d="m 145.73973,266.78265 c -2.921,0 -5.29167,2.37067 -5.29167,5.29167 0,2.921 2.37067,5.29167 5.29167,5.29167 2.921,0 5.29167,-2.37067 5.29167,-5.29167 0,-2.921 -2.37067,-5.29167 -5.29167,-5.29167 z m -0.52917,9.48796 c -2.0902,-0.25929 -3.70416,-2.03729 -3.70416,-4.19629 0,-0.32808 0.0423,-0.64029 0.11112,-0.94721 l 2.53471,2.53471 v 0.52917 c 0,0.58208 0.47625,1.05833 1.05833,1.05833 z m 3.65125,-1.34408 c -0.13758,-0.42863 -0.52916,-0.73554 -1.00541,-0.73554 h -0.52917 v -1.5875 c 0,-0.29104 -0.23812,-0.52917 -0.52917,-0.52917 h -3.175 v -1.05833 h 1.05834 c 0.29104,0 0.52916,-0.23813 0.52916,-0.52917 v -1.05833 h 1.05834 c 0.58208,0 1.05833,-0.47625 1.05833,-1.05834 v -0.21695 c 1.55046,0.6297 2.64583,2.14841 2.64583,3.92112 0,1.10067 -0.42333,2.10079 -1.11125,2.85221 z"
+         inkscape:connector-curvature="0"
+         style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none" />
+    </g>
+    <g
+       id="g5520"
+       transform="matrix(0.9,0,0,0.9,17.095922,-11.567826)"
+       style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none">
+      <path
+         id="path5068"
+         d="m 133.30706,267.84099 h -8.46666 c -0.58209,0 -1.05304,0.47625 -1.05304,1.05833 l -0.005,6.35 c 0,0.58208 0.47625,1.05833 1.05834,1.05833 h 8.46666 c 0.58209,0 1.05834,-0.47625 1.05834,-1.05833 v -6.35 c 0,-0.58208 -0.47625,-1.05833 -1.05834,-1.05833 z m 0,7.40833 h -8.46666 v -5.29167 l 4.23333,2.64584 4.23333,-2.64584 z m -4.23333,-3.70417 -4.23333,-2.64583 h 8.46666 z"
+         inkscape:connector-curvature="0"
+         style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none" />
+    </g>
+    <g
+       id="g5514"
+       transform="matrix(0.9,0,0,0.9,20.404675,-11.567826)"
+       style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none">
+      <path
+         id="path5116"
+         d="m 162.40573,266.78265 c -2.921,0 -5.29167,2.37067 -5.29167,5.29167 0,2.921 2.37067,5.29167 5.29167,5.29167 2.921,0 5.29167,-2.37067 5.29167,-5.29167 0,-2.921 -2.37067,-5.29167 -5.29167,-5.29167 z m 0.52917,7.9375 h -1.05834 v -1.05833 h 1.05834 z m 0,-2.11666 h -1.05834 v -3.175 h 1.05834 z"
+         inkscape:connector-curvature="0"
+         style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none" />
+    </g>
+    <g
+       id="g5501"
+       transform="matrix(0.9,0,0,0.9,27.021678,-11.329704)"
+       style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none">
+      <path
+         id="path5180"
+         d="m 232.24473,269.95765 h -0.52917 v -1.05833 c 0,-1.4605 -1.18533,-2.64583 -2.64583,-2.64583 -1.4605,0 -2.64583,1.18533 -2.64583,2.64583 v 1.05833 h -0.52917 c -0.58208,0 -1.05833,0.47625 -1.05833,1.05834 v 5.29166 c 0,0.58209 0.47625,1.05834 1.05833,1.05834 h 6.35 c 0.58208,0 1.05833,-0.47625 1.05833,-1.05834 v -5.29166 c 0,-0.58209 -0.47625,-1.05834 -1.05833,-1.05834 z m -3.175,4.7625 c -0.58208,0 -1.05833,-0.47625 -1.05833,-1.05833 0,-0.58208 0.47625,-1.05833 1.05833,-1.05833 0.58208,0 1.05833,0.47625 1.05833,1.05833 0,0.58208 -0.47625,1.05833 -1.05833,1.05833 z m 1.64042,-4.7625 h -3.28084 v -1.05833 c 0,-0.90487 0.73555,-1.64042 1.64042,-1.64042 0.90488,0 1.64042,0.73555 1.64042,1.64042 z"
+         inkscape:connector-curvature="0"
+         style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none" />
+    </g>
+    <g
+       id="g5523"
+       transform="matrix(0.9,0,0,0.9,15.441937,-11.567826)"
+       style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none">
+      <path
+         id="path5196"
+         d="m 109.56081,271.43403 c 0.762,1.49754 1.98967,2.71992 3.48721,3.48721 l 1.16417,-1.16417 c 0.14287,-0.14287 0.35454,-0.1905 0.53975,-0.127 0.59267,0.19579 1.23296,0.30163 1.88912,0.30163 0.29105,0 0.52917,0.23812 0.52917,0.52916 v 1.84679 c 0,0.29105 -0.23812,0.52917 -0.52917,0.52917 -4.96887,0 -8.99583,-4.02696 -8.99583,-8.99583 0,-0.29104 0.23813,-0.52917 0.52917,-0.52917 h 1.85208 c 0.29104,0 0.52917,0.23813 0.52917,0.52917 0,0.66146 0.10583,1.29646 0.30162,1.88912 0.0582,0.18521 0.0159,0.39159 -0.13229,0.53975 z"
+         inkscape:connector-curvature="0"
+         style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none" />
+    </g>
+    <g
+       id="g5511"
+       transform="matrix(0.9,0,0,0.9,22.058951,-11.567826)"
+       style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none">
+      <path
+         id="path5226"
+         d="m 175.89673,275.77849 c 0,0.58208 0.47625,1.05833 1.05833,1.05833 h 4.23334 c 0.58208,0 1.05833,-0.47625 1.05833,-1.05833 v -6.35 h -6.35 z m 6.87917,-7.9375 h -1.85209 l -0.52916,-0.52917 h -2.64584 l -0.52916,0.52917 h -1.85209 v 1.05833 h 7.40834 z"
+         inkscape:connector-curvature="0"
+         style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none" />
+    </g>
+    <g
+       id="g5508"
+       transform="matrix(0.9,0,0,0.9,23.083178,-12.044074)"
+       style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none">
+      <path
+         id="path5258"
+         d="m 200.09956,268.90461 c -0.10583,-0.31221 -0.40216,-0.53446 -0.75141,-0.53446 h -5.82084 c -0.34925,0 -0.64029,0.22225 -0.75141,0.53446 l -1.10067,3.16971 v 4.23333 c 0,0.29105 0.23813,0.52917 0.52917,0.52917 h 0.52916 c 0.29105,0 0.52917,-0.23812 0.52917,-0.52917 v -0.52916 h 6.35 v 0.52916 c 0,0.29105 0.23813,0.52917 0.52917,0.52917 h 0.52916 c 0.29105,0 0.52917,-0.23812 0.52917,-0.52917 v -4.23333 z m -6.57225,5.28638 c -0.4392,0 -0.79375,-0.35454 -0.79375,-0.79375 0,-0.43921 0.35455,-0.79375 0.79375,-0.79375 0.43921,0 0.79375,0.35454 0.79375,0.79375 0,0.43921 -0.35454,0.79375 -0.79375,0.79375 z m 5.82084,0 c -0.43921,0 -0.79375,-0.35454 -0.79375,-0.79375 0,-0.43921 0.35454,-0.79375 0.79375,-0.79375 0.43921,0 0.79375,0.35454 0.79375,0.79375 0,0.43921 -0.35454,0.79375 -0.79375,0.79375 z m -6.61459,-2.64584 0.79375,-2.38125 h 5.82084 l 0.79375,2.38125 z"
+         inkscape:connector-curvature="0"
+         style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none" />
+    </g>
+    <g
+       id="g5529"
+       transform="matrix(0.9,0,0,0.9,16.377135,-9.024646)"
+       style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none">
+      <path
+         id="path5276"
+         d="m 90.091732,265.72432 -0.9525,-0.94721 -0.746125,0.74612 0.947208,0.94721 z m -1.4605,2.99508 h -1.5875 v 1.05833 h 1.5875 z m 4.7625,-5.26521 h -1.058334 v 1.56104 h 1.058334 z m 3.942291,2.06904 -0.746125,-0.74612 -0.947208,0.94721 0.746125,0.74612 z m -1.698625,7.24959 0.947209,0.9525 0.746125,-0.74613 -0.9525,-0.94721 z m 1.4605,-4.05342 v 1.05833 h 1.5875 v -1.05833 z m -4.233333,-2.64583 c -1.751542,0 -3.175,1.42346 -3.175,3.175 0,1.75154 1.423458,3.175 3.175,3.175 1.751542,0 3.175,-1.42346 3.175,-3.175 0,-1.75154 -1.423458,-3.175 -3.175,-3.175 z m -0.529167,8.96937 h 1.058334 v -1.56104 h -1.058334 z m -3.942291,-2.06904 0.746125,0.74613 0.947208,-0.9525 -0.746125,-0.74613 z"
+         inkscape:connector-curvature="0"
+         style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none" />
+    </g>
+    <g
+       id="g5526"
+       transform="matrix(0.9,0,0,0.9,12.133433,-11.567826)"
+       style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none">
+      <path
+         id="path5292"
+         d="m 82.965107,271.03715 c -0.359833,-1.82562 -1.963208,-3.19616 -3.889375,-3.19616 -1.529292,0 -2.8575,0.86783 -3.518958,2.13783 -1.592792,0.16933 -2.831042,1.51871 -2.831042,3.15383 0,1.75155 1.423458,3.175 3.175,3.175 h 6.879167 c 1.4605,0 2.645833,-1.18533 2.645833,-2.64583 0,-1.397 -1.084792,-2.52942 -2.460625,-2.62467 z"
+         inkscape:connector-curvature="0"
+         style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none" />
+    </g>
+    <g
+       id="g5505"
+       transform="matrix(0.9,0,0,0.9,24.226664,-13.394297)"
+       style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none">
+      <g
+         style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none"
+         transform="translate(-3.4214872,18.573773)"
+         id="g5428">
+        <path
+           style="fill:#0000ff;stroke:#0000ff;stroke-width:0.11111111;stroke-miterlimit:4;stroke-dasharray:none"
+           inkscape:connector-curvature="0"
+           clip-path="url(#b)"
+           d="m 215.50525,260.29246 c 0,0.29104 0.23813,0.52917 0.52917,0.52917 h 2.11666 c 0.29105,0 0.52917,-0.23813 0.52917,-0.52917 v -0.52917 h -3.175 z m 1.5875,-10.05417 c -2.04258,0 -3.70417,1.66159 -3.70417,3.70417 0,1.25942 0.62971,2.36538 1.5875,3.03742 v 1.19591 c 0,0.29105 0.23813,0.52917 0.52917,0.52917 h 3.175 c 0.29104,0 0.52917,-0.23812 0.52917,-0.52917 v -1.19591 c 0.95779,-0.67204 1.5875,-1.778 1.5875,-3.03742 0,-2.04258 -1.66159,-3.70417 -3.70417,-3.70417 z"
+           id="path5312"
+           sodipodi:nodetypes="ssssccssscsssscss" />
+      </g>
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="ReserveIcons"
+     sodipodi:insensitive="true"
+     style="display:none">
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g4912"
+       transform="matrix(0.52916667,0,0,0.52916667,139.48269,349.20905)">
+      <path
+         id="path4898"
+         d="M 22,9.24 14.81,8.62 12,2 9.19,8.63 2,9.24 7.46,13.97 5.82,21 12,17.27 18.18,21 16.55,13.97 Z m -10,6.16 -3.76,2.27 1,-4.28 -3.32,-2.88 4.38,-0.38 1.7,-4.03 1.71,4.04 4.38,0.38 -3.32,2.88 1,4.28 z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path4900"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g4931"
+       transform="matrix(0.52916667,0,0,0.52916667,175.58285,349.20905)">
+      <path
+         id="path4914"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path4916"
+         d="M 12,17.27 18.18,21 16.54,13.97 22,9.24 14.81,8.63 12,2 9.19,8.63 2,9.24 7.46,13.97 5.82,21 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path4918"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g4963"
+       transform="matrix(0.52916667,0,0,0.52916667,13.132165,349.20905)">
+      <path
+         id="path4949"
+         d="m 13.127,14.56 1.43,-1.43 6.44,6.443 L 19.57,21 Z M 17.42,8.83 20.28,5.97 C 16.33,2.02 9.93,2.01 5.98,5.95 9.91,4.65 14.29,5.7 17.42,8.83 Z M 5.95,5.98 C 2.01,9.93 2.02,16.33 5.97,20.28 L 8.83,17.42 C 5.7,14.29 4.65,9.91 5.95,5.98 Z M 5.97,5.96 5.96,5.97 c -0.38,3.01 1.17,6.88 4.3,10.02 l 5.73,-5.73 C 12.86,7.13 8.98,5.58 5.97,5.96 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path4951"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g4982"
+       transform="matrix(0.52916667,0,0,0.52916667,31.182238,349.20905)">
+      <circle
+         id="circle4965"
+         r="2"
+         cy="19"
+         cx="12"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path4967"
+         d="m 10,3 h 4 v 12 h -4 z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path4969"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g5014"
+       transform="matrix(0.52916667,0,0,0.52916667,103.38254,349.20905)">
+      <path
+         id="path5000"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path5002"
+         d="M 19.35,10.04 C 18.67,6.59 15.64,4 12,4 9.11,4 6.61,5.64 5.36,8.04 2.35,8.36 0,10.9 0,14 c 0,3.31 2.69,6 6,6 h 13 c 2.76,0 5,-2.24 5,-5 0,-2.64 -2.05,-4.78 -4.65,-4.96 z M 19,18 H 6 c -2.21,0 -4,-1.79 -4,-4 0,-2.21 1.79,-4 4,-4 2.21,0 4,1.79 4,4 h 2 C 12,11.24 10.14,8.92 7.6,8.22 8.61,6.88 10.2,6 12,6 c 3.03,0 5.5,2.47 5.5,5.5 V 12 H 19 c 1.65,0 3,1.35 3,3 0,1.65 -1.35,3 -3,3 z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g5030"
+       transform="matrix(0.52916667,0,0,0.52916667,265.83323,349.20905)">
+      <path
+         id="path5016"
+         d="M 12,1 3,5 v 6 c 0,5.55 3.84,10.74 9,12 5.16,-1.26 9,-6.45 9,-12 V 5 Z m 0,10.99 h 7 c -0.53,4.12 -3.28,7.79 -7,8.94 V 12 H 5 V 6.3 l 7,-3.11 z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path5018"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g5048"
+       transform="matrix(0.52916667,0,0,0.52916667,229.73306,349.20905)">
+      <path
+         id="path5038"
+         d="m 21,10 c -1.1,0 -2,0.9 -2,2 v 3 H 5 V 12 C 5,10.9 4.1,10 3,10 1.9,10 1,10.9 1,12 v 5 c 0,1.1 0.9,2 2,2 h 18 c 1.1,0 2,-0.9 2,-2 v -5 c 0,-1.1 -0.9,-2 -2,-2 z M 18,5 H 6 C 4.9,5 4,5.9 4,7 v 2.15 c 1.16,0.41 2,1.51 2,2.82 V 14 h 12 v -2.03 c 0,-1.3 0.84,-2.4 2,-2.82 V 7 C 20,5.9 19.1,5 18,5 Z"
+         clip-path="url(#b)"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g5096"
+       transform="matrix(0.52916667,0,0,0.52916667,67.282381,349.20905)">
+      <path
+         id="path5082"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path5084"
+         d="M 12,1 3,5 v 6 c 0,5.55 3.84,10.74 9,12 5.16,-1.26 9,-6.45 9,-12 V 5 Z M 10,17 6,13 7.41,11.59 10,14.17 16.59,7.58 18,9 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g5112"
+       transform="matrix(0.52916667,0,0,0.52916667,49.232314,349.20905)">
+      <path
+         id="path5098"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path5100"
+         d="m 11,15 h 2 v 2 h -2 z m 0,-8 h 2 v 6 H 11 Z M 11.99,2 C 6.47,2 2,6.48 2,12 2,17.52 6.47,22 11.99,22 17.52,22 22,17.52 22,12 22,6.48 17.52,2 11.99,2 Z M 12,20 C 7.58,20 4,16.42 4,12 4,7.58 7.58,4 12,4 c 4.42,0 8,3.58 8,8 0,4.42 -3.58,8 -8,8 z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g5144"
+       transform="matrix(0.52916667,0,0,0.52916667,193.63293,349.20905)">
+      <path
+         id="path5130"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path5132"
+         d="M 12,2 C 6.48,2 2,6.48 2,12 2,17.52 6.48,22 12,22 17.52,22 22,17.52 22,12 22,6.48 17.52,2 12,2 Z M 10,17 5,12 6.41,10.59 10,14.17 17.59,6.58 19,8 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g5160"
+       transform="matrix(0.52916667,0,0,0.52916667,157.53277,349.20905)">
+      <path
+         id="path5146"
+         d="M 20,2 H 4 C 2.9,2 2.01,2.9 2.01,4 L 2,22 6,18 h 14 c 1.1,0 2,-0.9 2,-2 V 4 C 22,2.9 21.1,2 20,2 Z m -7,9 H 11 V 5 h 2 z m 0,4 h -2 v -2 h 2 z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path5148"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g5176"
+       transform="matrix(0.52916667,0,0,0.52916667,85.332458,349.20905)">
+      <path
+         id="path5162"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path5164"
+         d="m 1,9 2,2 C 7.97,6.03 16.03,6.03 21,11 L 23,9 C 16.93,2.93 7.08,2.93 1,9 Z m 8,8 3,3 3,-3 c -1.65,-1.66 -4.34,-1.66 -6,0 z m -4,-4 2,2 c 2.76,-2.76 7.24,-2.76 10,0 l 2,-2 C 15.14,9.14 8.87,9.14 5,13 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g5224"
+       transform="matrix(0.52916667,0,0,0.52916667,121.43261,349.20905)">
+      <path
+         id="path5210"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path5212"
+         d="m 19.43,12.98 c 0.04,-0.32 0.07,-0.64 0.07,-0.98 0,-0.34 -0.03,-0.66 -0.07,-0.98 l 2.11,-1.65 c 0.19,-0.15 0.24,-0.42 0.12,-0.64 l -2,-3.46 C 19.54,5.05 19.27,4.97 19.05,5.05 l -2.49,1 C 16.04,5.65 15.48,5.32 14.87,5.07 L 14.49,2.42 C 14.46,2.18 14.25,2 14,2 H 10 C 9.75,2 9.54,2.18 9.51,2.42 L 9.13,5.07 C 8.52,5.32 7.96,5.66 7.44,6.05 l -2.49,-1 C 4.72,4.96 4.46,5.05 4.34,5.27 l -2,3.46 C 2.21,8.95 2.27,9.22 2.46,9.37 l 2.11,1.65 C 4.53,11.34 4.5,11.67 4.5,12 c 0,0.33 0.03,0.66 0.07,0.98 l -2.11,1.65 c -0.19,0.15 -0.24,0.42 -0.12,0.64 l 2,3.46 c 0.12,0.22 0.39,0.3 0.61,0.22 l 2.49,-1 c 0.52,0.4 1.08,0.73 1.69,0.98 l 0.38,2.65 C 9.54,21.82 9.75,22 10,22 h 4 c 0.25,0 0.46,-0.18 0.49,-0.42 l 0.38,-2.65 c 0.61,-0.25 1.17,-0.59 1.69,-0.98 l 2.49,1 c 0.23,0.09 0.49,0 0.61,-0.22 l 2,-3.46 c 0.12,-0.22 0.07,-0.49 -0.12,-0.64 z M 12,15.5 c -1.93,0 -3.5,-1.57 -3.5,-3.5 0,-1.93 1.57,-3.5 3.5,-3.5 1.93,0 3.5,1.57 3.5,3.5 0,1.93 -1.57,3.5 -3.5,3.5 z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g5256"
+       transform="matrix(0.52916667,0,0,0.52916667,247.78314,349.20905)">
+      <path
+         id="path5242"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path5244"
+         d="m 22,5.72 -4.6,-3.86 -1.29,1.53 4.6,3.86 z M 7.88,3.39 6.6,1.86 2,5.71 3.29,7.24 Z M 12.5,8 H 11 v 6 l 4.75,2.85 0.75,-1.23 -4,-2.37 z M 12,4 c -4.97,0 -9,4.03 -9,9 0,4.97 4.02,9 9,9 4.97,0 9,-4.03 9,-9 0,-4.97 -4.03,-9 -9,-9 z m 0,16 C 8.13,20 5,16.87 5,13 5,9.13 8.13,6 12,6 c 3.87,0 7,3.13 7,7 0,3.87 -3.13,7 -7,7 z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+    <g
+       style="display:inline;fill:none;stroke:#ff00ff"
+       id="g5338"
+       transform="matrix(0.52916667,0,0,0.52916667,211.68299,349.20905)">
+      <path
+         id="path5324"
+         d="M 0,0 H 24 V 24 H 0 Z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+      <path
+         id="path5326"
+         d="m 12,17 c 1.1,0 2,-0.9 2,-2 0,-1.1 -0.9,-2 -2,-2 -1.1,0 -2,0.9 -2,2 0,1.1 0.9,2 2,2 z M 18,8 H 17 V 6 C 17,3.24 14.76,1 12,1 9.24,1 7,3.24 7,6 h 1.9 c 0,-1.71 1.39,-3.1 3.1,-3.1 1.71,0 3.1,1.39 3.1,3.1 V 8 H 6 C 4.9,8 4,8.9 4,10 v 10 c 0,1.1 0.9,2 2,2 h 12 c 1.1,0 2,-0.9 2,-2 V 10 C 20,8.9 19.1,8 18,8 Z m 0,12 H 6 V 10 h 12 z"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ff00ff" />
+    </g>
+  </g>
+  <g
+     inkscape:label="Raster"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,3)"
+     style="display:none"
+     sodipodi:insensitive="true">
+    <path
+       inkscape:connector-curvature="0"
+       d="M 0,297 V -2.9999927"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332"
+       id="path4513" />
+    <path
+       inkscape:connector-curvature="0"
+       d="M 0,-2.9999927 H 300"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332"
+       id="path4515" />
+    <path
+       inkscape:connector-curvature="0"
+       d="M 300,297 V -2.9999927 H 0 V 297 Z"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332"
+       id="path4715" />
+    <g
+       id="g5164"
+       style="stroke:#0000ff"
+       transform="translate(-100,99.999997)">
+      <path
+         id="path4501"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 160.67,-42.329992 h 12"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4503"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 172.67,-42.329992 v 12"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4505"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 172.67,-30.329992 h -12"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4507"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 160.67,-30.329992 v -12"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4517"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 189.336,-42.329992 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4519"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 206.002,-42.329992 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4521"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 222.668,-42.329992 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4523"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 239.334,-42.329992 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4525"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 256,-42.329992 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4527"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 272.666,-42.329992 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4529"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 289.332,-42.329992 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4531"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 305.998,-42.329992 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4533"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 322.664,-42.329992 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4535"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 172.67,-25.663994 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4537"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 189.336,-25.663994 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4539"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 206.002,-25.663994 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4541"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 222.668,-25.663994 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4543"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 239.334,-25.663994 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4545"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 256,-25.663994 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4547"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 272.666,-25.663994 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4549"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 289.332,-25.663994 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4551"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 305.998,-25.663994 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4553"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 322.664,-25.663994 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4555"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 172.67,-8.9979932 h -12 V 3.0020064 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4557"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 189.336,-8.9979932 h -12 V 3.0020064 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4559"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 206.002,-8.9979932 h -12 V 3.0020064 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4561"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 222.668,-8.9979932 h -12 V 3.0020064 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4563"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 239.334,-8.9979932 h -12 V 3.0020064 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4565"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="M 256,-8.9979932 H 244 V 3.0020064 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4567"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 272.666,-8.9979932 h -12 V 3.0020064 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4569"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 289.332,-8.9979932 h -12 V 3.0020064 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4571"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 305.998,-8.9979932 h -12 V 3.0020064 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4573"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 322.664,-8.9979932 h -12 V 3.0020064 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4575"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 172.67,7.6680075 h -12 V 19.667997 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4577"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 189.336,7.6680075 h -12 V 19.667997 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4579"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 206.002,7.6680075 h -12 V 19.667997 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4581"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 222.668,7.6680075 h -12 V 19.667997 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4583"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 239.334,7.6680075 h -12 V 19.667997 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4585"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="M 256,7.6680075 H 244 V 19.667997 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4587"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 272.666,7.6680075 h -12 V 19.667997 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4589"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 289.332,7.6680075 h -12 V 19.667997 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4591"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 305.998,7.6680075 h -12 V 19.667997 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4593"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 322.664,7.6680075 h -12 V 19.667997 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4595"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 172.67,24.334003 h -12 v 11.999992 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4597"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 189.336,24.334003 h -12 v 11.999992 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4599"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 206.002,24.334003 h -12 v 11.999992 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4601"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 222.668,24.334003 h -12 v 11.999992 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4603"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 239.334,24.334003 h -12 v 11.999992 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4605"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 256,24.334003 h -12 v 11.999992 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4607"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 272.666,24.334003 h -12 v 11.999992 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4609"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 289.332,24.334003 h -12 v 11.999992 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4611"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 305.998,24.334003 h -12 v 11.999992 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4613"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 322.664,24.334003 h -12 v 11.999992 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4615"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 172.67,41.000001 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4617"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 189.336,41.000001 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4619"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 206.002,41.000001 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4621"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 222.668,41.000001 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4623"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 239.334,41.000001 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4625"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 256,41.000001 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4627"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 272.666,41.000001 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4629"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 289.332,41.000001 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4631"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 305.998,41.000001 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4633"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 322.664,41.000001 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4635"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 172.67,57.665999 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4637"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 189.336,57.665999 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4639"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 206.002,57.665999 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4641"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 222.668,57.665999 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4643"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 239.334,57.665999 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4645"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 256,57.665999 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4647"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 272.666,57.665999 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4649"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 289.332,57.665999 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4651"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 305.998,57.665999 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4653"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 322.664,57.665999 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4655"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 172.67,74.331997 h -12 v 12.000019 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4657"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 189.336,74.331997 h -12 v 12.000019 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4659"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 206.002,74.331997 h -12 v 12.000019 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4661"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 222.668,74.331997 h -12 v 12.000019 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4663"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 239.334,74.331997 h -12 v 12.000019 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4665"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 256,74.331997 h -12 v 12.000019 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4667"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 272.666,74.331997 h -12 v 12.000019 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4669"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 289.332,74.331997 h -12 v 12.000019 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4671"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 305.998,74.331997 h -12 v 12.000019 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4673"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 322.664,74.331997 h -12 v 12.000019 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4675"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 172.67,90.997995 h -12 v 12.000015 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4677"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 189.336,90.997995 h -12 v 12.000015 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4679"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 206.002,90.997995 h -12 v 12.000015 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4681"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 222.668,90.997995 h -12 v 12.000015 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4683"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 239.334,90.997995 h -12 v 12.000015 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4685"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 256,90.997995 h -12 v 12.000015 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4687"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 272.666,90.997995 h -12 v 12.000015 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4689"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 289.332,90.997995 h -12 v 12.000015 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4691"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 305.998,90.997995 h -12 v 12.000015 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4693"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 322.664,90.997995 h -12 v 12.000015 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4695"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 172.67,107.66399 h -12 v 12.00002 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4697"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 189.336,107.66399 h -12 v 12.00002 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4699"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 206.002,107.66399 h -12 v 12.00002 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4701"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 222.668,107.66399 h -12 v 12.00002 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4703"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 239.334,107.66399 h -12 v 12.00002 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4705"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 256,107.66399 h -12 v 12.00002 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4707"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 272.666,107.66399 h -12 v 12.00002 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4709"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 289.332,107.66399 h -12 v 12.00002 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4711"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 305.998,107.66399 h -12 v 12.00002 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4713"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 322.664,107.66399 h -12 v 12.00002 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4717"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 339.33,-42.329992 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4719"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 339.33,-25.663994 h -12 v 12 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4721"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 339.33,-8.9979932 h -12 V 3.0020064 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4723"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 339.33,7.6680075 h -12 V 19.667997 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4725"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 339.33,24.334003 h -12 v 11.999992 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4727"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 339.33,41.000001 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4729"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 339.33,57.665999 h -12 v 12.000018 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4731"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 339.33,74.331997 h -12 v 12.000019 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4733"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 339.33,90.997995 h -12 v 12.000015 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4735"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 339.33,107.66399 h -12 v 12.00002 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4737"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 172.67,124.33002 h -12 v 11.99999 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4739"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 189.336,124.33002 h -12 v 11.99999 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4741"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 206.002,124.33002 h -12 v 11.99999 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4743"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 222.668,124.33002 h -12 v 11.99999 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4745"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 239.334,124.33002 h -12 v 11.99999 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4747"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 256,124.33002 h -12 v 11.99999 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4749"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 272.666,124.33002 h -12 v 11.99999 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4751"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 289.332,124.33002 h -12 v 11.99999 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4753"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 305.998,124.33002 h -12 v 11.99999 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4755"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 322.664,124.33002 h -12 v 11.99999 h 12 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path4757"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458332"
+         d="m 339.33,124.33002 h -12 v 11.99999 h 12 z"
+         inkscape:connector-curvature="0" />
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="Font"
+     transform="translate(0,-200)"
+     style="display:inline"
+     sodipodi:insensitive="true">
+    <g
+       aria-label="ESKISTLFÜNF"
+       style="font-style:normal;font-weight:normal;font-size:14.3969965px;line-height:8.99812222px;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;display:inline;fill:#0000ff;fill-opacity:1;stroke:#0000ff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="text48735">
+      <path
+         d="m 69.862069,271.77142 h -5.918903 v -10.27724 h 5.918903 v 1.15285 h -4.611402 v 3.17737 h 4.337248 v 1.13879 h -4.337248 v 3.65538 h 4.611402 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39657211px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4648"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 80.003078,271.42697 v -1.25126 q 1.48324,0.60454 2.910244,0.60454 2.460352,0 2.460352,-1.6871 0,-0.73107 -0.4991,-1.12473 -0.49207,-0.39365 -2.003429,-0.93493 -1.462152,-0.51316 -2.101843,-1.22315 -0.632662,-0.71701 -0.632662,-1.85581 0,-1.22314 0.899786,-1.91204 0.906815,-0.69593 2.48144,-0.69593 1.609773,0 2.924304,0.54831 l -0.449893,1.15285 q -1.356708,-0.54831 -2.530648,-0.54831 -2.059666,0 -2.059666,1.46918 0,0.71702 0.456923,1.15285 0.463952,0.43584 1.905015,0.93494 1.729276,0.6186 2.305701,1.27938 0.583455,0.65375 0.583455,1.6871 0,1.34968 -0.977111,2.12293 -0.970082,0.76622 -2.762624,0.76622 -1.862837,0 -2.910244,-0.48504 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39657211px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4650"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 104.0275,271.77142 h -1.48324 l -3.16331,-4.90664 -0.984141,0.80137 v 4.10527 h -1.307501 v -10.27724 h 1.307501 v 5.13862 l 0.850579,-1.18097 3.184402,-3.95765 h 1.46918 l -3.66241,4.47784 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39657211px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4652"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 119.23683,271.77142 h -5.45495 v -0.86463 l 2.07373,-0.1406 v -8.26678 l -2.07373,-0.14059 v -0.86464 h 5.45495 v 0.86464 l -2.06669,0.14059 v 8.26678 l 2.06669,0.1406 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39657211px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4654"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 129.78556,271.42697 v -1.25126 q 1.48324,0.60454 2.91024,0.60454 2.46035,0 2.46035,-1.6871 0,-0.73107 -0.4991,-1.12473 -0.49207,-0.39365 -2.00342,-0.93493 -1.46216,-0.51316 -2.10185,-1.22315 -0.63266,-0.71701 -0.63266,-1.85581 0,-1.22314 0.89979,-1.91204 0.90681,-0.69593 2.48144,-0.69593 1.60977,0 2.9243,0.54831 l -0.44989,1.15285 q -1.35671,-0.54831 -2.53065,-0.54831 -2.05967,0 -2.05967,1.46918 0,0.71702 0.45693,1.15285 0.46395,0.43584 1.90501,0.93494 1.72928,0.6186 2.3057,1.27938 0.58346,0.65375 0.58346,1.6871 0,1.34968 -0.97711,2.12293 -0.97009,0.76622 -2.76263,0.76622 -1.86284,0 -2.91024,-0.48504 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39657211px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4656"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 150.35845,271.77142 h -1.31453 v -9.12439 h -2.93836 v -1.15285 h 7.18423 v 1.15285 h -2.93134 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39657211px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4658"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 163.6206,271.77142 v -10.27724 h 1.31453 v 9.11033 h 4.46378 v 1.16691 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39657211px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4660"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 181.59958,271.77142 h -1.3075 v -10.27724 h 5.91188 v 1.15285 h -4.60438 v 3.62726 h 4.33725 v 1.15286 h -4.33725 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39657211px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4662"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 202.93168,261.48012 v 6.66404 q 0,1.82769 -0.88573,2.79777 -0.88572,0.97008 -2.60094,0.97008 -3.39528,0 -3.39528,-3.79597 v -6.62186 h 1.3075 v 6.55157 q 0,2.72044 2.15808,2.72044 2.07372,0 2.10887,-2.7345 v -6.55157 z m -4.75199,-2.60797 q 0.67484,0 0.67484,0.71702 0,0.72404 -0.67484,0.72404 -0.67484,0 -0.67484,-0.72404 0,-0.71702 0.67484,-0.71702 z m 2.63609,0 q 0.67484,0 0.67484,0.71702 0,0.72404 -0.67484,0.72404 -0.67484,0 -0.67484,-0.72404 0,-0.71702 0.67484,-0.71702 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39657211px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4664"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 219.44149,271.77142 h -1.51136 l -4.07716,-8.50578 h -0.0562 q 0.12653,1.94719 0.12653,2.93133 v 5.57445 h -1.20909 v -10.27724 h 1.4973 l 4.0631,8.46361 h 0.0422 q -0.0984,-2.12996 -0.0984,-2.83995 v -5.62366 h 1.22315 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39657211px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4666"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 231.38205,271.77142 h -1.3075 v -10.27724 h 5.91188 v 1.15285 h -4.60438 v 3.62726 h 4.33725 v 1.15286 h -4.33725 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39657211px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4668"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       aria-label="ZEHNZWANZIG"
+       style="font-style:normal;font-weight:normal;font-size:14.26251221px;line-height:8.91407013px;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;display:inline;fill:#0000ff;fill-opacity:1;stroke:#0000ff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="text25409">
+      <path
+         d="m 71.06028,288.30475 h -7.117119 v -1.00977 l 5.522383,-8.01546 h -5.376141 v -1.15601 h 6.831598 v 1.00977 l -5.522383,8.01546 h 5.661662 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26209354px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4672"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 87.12115,288.30475 h -5.863614 v -10.18124 h 5.863614 v 1.14208 h -4.568327 v 3.14769 h 4.296735 v 1.12815 h -4.296735 v 3.62124 h 4.568327 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26209354px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4674"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 103.87841,288.30475 h -1.30225 v -4.74939 h -4.073889 v 4.74939 H 97.20002 v -10.18124 h 1.302251 v 4.28977 h 4.073889 v -4.28977 h 1.30225 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26209354px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4676"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 120.37801,288.30475 h -1.49724 l -4.03907,-8.42634 h -0.0557 q 0.12535,1.92901 0.12535,2.90396 v 5.52238 h -1.19779 v -10.18124 h 1.48331 l 4.02514,8.38455 h 0.0418 q -0.0975,-2.11007 -0.0975,-2.81342 v -5.57113 h 1.21172 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26209354px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4678"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 137.11438,288.30475 h -7.11712 v -1.00977 l 5.52238,-8.01546 h -5.37614 v -1.15601 h 6.8316 v 1.00977 l -5.52238,8.01546 h 5.66166 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26209354px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4680"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 149.47741,281.28512 h 1.23262 l 1.00976,3.6282 q 0.4248,1.5251 0.50141,2.13792 0.0139,-0.36908 0.45265,-4.31066 l 0.48747,-4.61707 h 1.18387 l -1.30225,10.18124 h -1.32315 l -1.16993,-4.03907 q -0.27856,-0.96102 -0.45962,-1.96382 -0.22285,1.20475 -0.45266,1.97775 l -1.08637,4.02514 h -1.32314 l -1.41367,-10.18124 h 1.18386 l 0.61283,4.61707 q 0.16017,1.22565 0.27855,2.63236 0.11839,1.40671 0.11839,1.6783 0.16713,-1.05155 0.48747,-2.17274 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26209354px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4682"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 169.30576,288.30475 -1.0028,-3.15465 h -3.41928 l -1.01673,3.15465 h -1.32315 l 3.36357,-10.22303 h 1.35797 l 3.3775,10.22303 z m -1.37189,-4.3037 -0.9262,-2.9527 q -0.27159,-0.86352 -0.43176,-1.57384 -0.13928,0.68942 -0.32034,1.27439 l -1.0028,3.25215 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26209354px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4684"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 186.43212,288.30475 h -1.49725 l -4.03907,-8.42634 h -0.0557 q 0.12535,1.92901 0.12535,2.90396 v 5.52238 h -1.19779 v -10.18124 h 1.48331 l 4.02515,8.38455 h 0.0418 q -0.0975,-2.11007 -0.0975,-2.81342 v -5.57113 h 1.21173 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26209354px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4686"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 203.16848,288.30475 h -7.11712 v -1.00977 l 5.52238,-8.01546 h -5.37614 v -1.15601 h 6.8316 v 1.00977 l -5.52238,8.01546 h 5.66166 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26209354px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4688"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 218.82545,288.30475 h -5.40399 v -0.85656 l 2.05435,-0.13928 v -8.18956 l -2.05435,-0.13928 v -0.85656 h 5.40399 v 0.85656 l -2.04739,0.13928 v 8.18956 l 2.04739,0.13928 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26209354px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4690"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 233.04784,282.92861 h 2.93878 v 4.99312 q -1.35797,0.5223 -2.92485,0.5223 -1.82454,0 -2.8552,-1.38582 -1.0237,-1.39278 -1.0237,-3.85801 0,-2.44433 1.12816,-3.83015 1.12815,-1.39278 3.1059,-1.39278 1.33707,0 2.40952,0.59889 l -0.50141,1.12816 q -1.01673,-0.58497 -1.94989,-0.58497 -1.33707,0 -2.08221,1.08637 -0.74514,1.0794 -0.74514,3.00841 0,4.09478 2.74378,4.09478 0.6755,0 1.40671,-0.20195 v -3.03627 h -1.65045 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26209354px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4692"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       aria-label="DREIVIERTEL"
+       style="font-style:normal;font-weight:normal;font-size:14.34030819px;line-height:8.96269321px;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;display:inline;fill:#0000ff;fill-opacity:1;stroke:#0000ff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="text25412">
+      <path
+         d="m 63.943158,305.048 v -10.23677 h 2.394649 q 2.219602,0 3.451936,1.32336 1.239336,1.32336 1.239336,3.697 0,2.52769 -1.281347,3.87205 -1.281348,1.34436 -3.697002,1.34436 z m 1.309355,-9.12347 v 8.00317 h 0.672182 q 3.72501,0 3.72501,-4.0541 0,-3.94907 -3.451936,-3.94907 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.33988762px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4696"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 82.169781,300.81886 v 4.22914 h -1.309355 v -10.23677 h 2.499678 q 3.640987,0 3.640987,2.90579 0,2.00954 -2.023549,2.74474 l 2.779754,4.58624 H 86.22388 l -2.450664,-4.22914 z m 0,-1.1063 h 1.148311 q 1.197325,0 1.764479,-0.46213 0.567154,-0.46212 0.567154,-1.4704 0,-0.98726 -0.560152,-1.42138 -0.560152,-0.43412 -1.80649,-0.43412 h -1.113302 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.33988762px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4698"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 103.53325,305.048 h -5.895594 v -10.23677 h 5.895594 v 1.14831 h -4.593241 v 3.16486 h 4.320171 v 1.13431 h -4.320171 v 3.64098 h 4.593241 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.33988762px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4700"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 119.68732,305.048 h -5.43348 v -0.86123 l 2.06556,-0.14004 v -8.23423 l -2.06556,-0.14004 v -0.86123 h 5.43348 v 0.86123 l -2.05856,0.14004 v 8.23423 l 2.05856,0.14004 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.33988762px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4702"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 136.21948,294.81123 h 1.39338 l -3.42393,10.23677 h -1.30936 l -3.40992,-10.23677 h 1.37237 l 2.06556,6.49076 q 0.28708,0.88924 0.61617,2.33863 0.21706,-1.01527 0.65117,-2.38064 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.33988762px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4704"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 152.80766,305.048 h -5.43347 v -0.86123 l 2.06556,-0.14004 v -8.23423 l -2.06556,-0.14004 v -0.86123 h 5.43347 v 0.86123 l -2.05856,0.14004 v 8.23423 l 2.05856,0.14004 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.33988762px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4706"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 169.77394,305.048 h -5.8956 v -10.23677 h 5.8956 v 1.14831 h -4.59324 v 3.16486 h 4.32017 v 1.13431 h -4.32017 v 3.64098 h 4.59324 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.33988762px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4708"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 181.53081,300.81886 v 4.22914 h -1.30935 v -10.23677 h 2.49968 q 3.64098,0 3.64098,2.90579 0,2.00954 -2.02355,2.74474 l 2.77976,4.58624 h -1.53342 l -2.45066,-4.22914 z m 0,-1.1063 h 1.14831 q 1.19733,0 1.76448,-0.46213 0.56716,-0.46212 0.56716,-1.4704 0,-0.98726 -0.56015,-1.42138 -0.56016,-0.43412 -1.80649,-0.43412 h -1.11331 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.33988762px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4710"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 200.42961,305.048 h -1.30935 v -9.08846 h -2.9268 v -1.14831 h 7.15594 v 1.14831 h -2.91979 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.33988762px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4712"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 219.45446,305.048 h -5.8956 v -10.23677 h 5.8956 v 1.14831 h -4.59324 v 3.16486 h 4.32017 v 1.13431 h -4.32017 v 3.64098 h 4.59324 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.33988762px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4714"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 230.23106,305.048 v -10.23677 h 1.30935 v 9.07446 h 4.44621 v 1.16231 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.33988762px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4716"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       aria-label="TGNACHVORJM"
+       style="font-style:normal;font-weight:normal;font-size:14.23891258px;line-height:8.8993187px;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;display:inline;fill:#0000ff;fill-opacity:1;stroke:#0000ff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="text25415">
+      <path
+         d="m 68.149355,321.64096 h -1.300096 v -9.0242 H 63.94316 v -1.14019 h 7.105341 v 1.14019 h -2.899146 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.23849201px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4720"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 84.405396,316.27372 h 2.933908 v 4.98486 q -1.355716,0.52143 -2.920003,0.52143 -1.821526,0 -2.85048,-1.38353 -1.022001,-1.39047 -1.022001,-3.85162 0,-2.44029 1.126287,-3.82381 1.126287,-1.39048 3.100766,-1.39048 1.334858,0 2.405526,0.5979 l -0.500572,1.12629 q -1.015049,-0.584 -1.946669,-0.584 -1.334858,0 -2.078764,1.08457 -0.743906,1.07762 -0.743906,3.00343 0,4.08801 2.739242,4.08801 0.674381,0 1.404382,-0.20162 v -3.03124 h -1.647716 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.23849201px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4722"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 103.82477,321.64096 h -1.49476 l -4.032385,-8.41239 h -0.05562 q 0.125143,1.92581 0.125143,2.89915 v 5.51324 h -1.195811 v -10.16439 h 1.480858 l 4.018485,8.37067 h 0.0417 q -0.0973,-2.10657 -0.0973,-2.80876 v -5.56191 h 1.20971 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.23849201px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4724"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 119.71234,321.64096 -1.00115,-3.14943 h -3.41362 l -1.01505,3.14943 h -1.32095 l 3.358,-10.20611 h 1.35572 l 3.37191,10.20611 z m -1.36962,-4.29658 -0.92467,-2.94781 q -0.27114,-0.86209 -0.43105,-1.57124 -0.13905,0.68829 -0.31981,1.27229 l -1.00114,3.24676 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.23849201px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4726"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 137.046,320.24353 v 1.12629 q -1.01505,0.41019 -2.48896,0.41019 -2.14828,0 -3.28848,-1.36267 -1.14019,-1.36267 -1.14019,-3.87248 0,-2.40553 1.24448,-3.80991 1.24448,-1.40438 3.39972,-1.40438 1.52952,0 2.66276,0.5979 l -0.54228,1.08458 q -1.07067,-0.54229 -2.12048,-0.54229 -1.49477,0 -2.38467,1.10543 -0.88991,1.09848 -0.88991,2.98257 0,1.99534 0.83429,3.04515 0.83429,1.04286 2.44029,1.04286 0.90381,0 2.27343,-0.40324 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.23849201px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4728"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 153.3368,321.64096 h -1.3001 v -4.74153 h -4.06714 v 4.74153 h -1.3001 v -10.16439 h 1.3001 v 4.28267 h 4.06714 v -4.28267 h 1.3001 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.23849201px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4730"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 169.16179,311.47657 h 1.38353 l -3.39972,10.16439 h -1.3001 l -3.38581,-10.16439 h 1.36267 l 2.05095,6.44486 q 0.28505,0.88296 0.61181,2.3221 0.21553,-1.0081 0.64658,-2.36381 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.23849201px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4732"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 183.01231,321.78001 q -3.69867,0 -3.69867,-5.24905 0,-5.2143 3.71257,-5.2143 1.77981,0 2.72534,1.36267 0.95248,1.35572 0.95248,3.86553 0,2.50981 -0.95943,3.87248 -0.95943,1.36267 -2.73229,1.36267 z m 0,-1.13324 q 1.20276,0 1.75895,-1.0081 0.56315,-1.00809 0.56315,-3.09381 0,-2.10657 -0.5701,-3.09381 -0.56314,-0.99419 -1.7381,-0.99419 -2.34295,0 -2.34295,4.088 0,4.10191 2.32905,4.10191 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.23849201px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4734"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 197.82225,317.44172 v 4.19924 h -1.30009 v -10.16439 h 2.482 q 3.61524,0 3.61524,2.88524 0,1.99534 -2.00924,2.72534 l 2.7601,4.55381 h -1.52257 l -2.43334,-4.19924 z m 0,-1.09848 h 1.14019 q 1.18886,0 1.75201,-0.45886 0.56314,-0.45885 0.56314,-1.46 0,-0.98029 -0.55619,-1.41133 -0.55619,-0.43105 -1.79372,-0.43105 h -1.10543 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.23849201px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4736"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 212.68086,321.36982 v -1.1541 q 1.12629,0.43105 2.14829,0.43105 1.11934,0 1.76591,-0.54924 0.64657,-0.55619 0.64657,-1.57819 v -7.04277 h 1.29314 v 7.02886 q 0,1.50172 -0.98028,2.39163 -0.97334,0.88295 -2.62105,0.88295 -1.50867,0 -2.25258,-0.41019 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.23849201px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4738"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 231.92643,321.64096 -1.93276,-8.89906 h -0.0556 q 0.12514,1.84934 0.12514,2.82267 v 6.07639 h -1.04981 v -10.16439 h 1.71724 l 1.72419,8.28725 h 0.0417 l 1.73809,-8.28725 h 1.75201 v 10.16439 h -1.06372 v -6.16677 q 0,-0.70914 0.0973,-2.71838 h -0.0556 l -1.96752,8.88515 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.23849201px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4740"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       aria-label="HALBQZWÖLFP"
+       style="font-style:normal;font-weight:normal;font-size:14.29806328px;line-height:8.93628979px;font-family:sans-serif;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#0000ff;fill-opacity:1;stroke:#0000ff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="text25418">
+      <path
+         d="m 70.638191,338.22778 h -1.305498 v -4.76122 h -4.084044 v 4.76122 h -1.305498 v -10.20662 h 1.305498 v 4.30047 h 4.084044 v -4.30047 h 1.305498 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.29764557px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4744"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 86.544718,338.22778 -1.005303,-3.16251 H 82.11161 l -1.019266,3.16251 h -1.326441 l 3.371954,-10.2485 h 1.361348 l 3.385917,10.2485 z m -1.375311,-4.31442 -0.928509,-2.96006 q -0.27227,-0.86568 -0.432839,-1.57777 -0.139625,0.69115 -0.321138,1.27757 l -1.005304,3.26026 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.29764557px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4746"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 97.696999,338.22778 v -10.20662 h 1.305497 v 9.04773 h 4.433104 v 1.15889 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.29764557px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4748"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 113.54768,328.02116 h 3.07176 q 1.91287,0 2.77156,0.61436 0.86568,0.60737 0.86568,1.96871 0,0.89361 -0.55152,1.48701 -0.54454,0.59341 -1.48003,0.71908 v 0.0698 q 2.31778,0.37699 2.31778,2.38759 0,1.3823 -0.8936,2.17118 -0.88662,0.78888 -2.4225,0.78888 h -3.67913 z m 1.3055,4.32839 h 1.98268 q 1.08907,0 1.58475,-0.38397 0.50265,-0.38397 0.50265,-1.27059 0,-0.83775 -0.53756,-1.20078 -0.53058,-0.36302 -1.68947,-0.36302 h -1.84305 z m 0,1.08908 v 3.68611 h 2.14325 q 2.17117,0 2.17117,-1.91287 0,-1.77324 -2.26193,-1.77324 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.29764557px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4750"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 135.1579,337.95551 q 0.59341,1.25663 1.94778,2.17118 l -0.84474,0.99134 q -1.64758,-1.1938 -2.28985,-2.79251 -0.25133,0.0419 -0.53058,0.0419 -3.71404,0 -3.71404,-5.27086 0,-5.23596 3.728,-5.23596 1.78721,0 2.73666,1.36833 0.95643,1.36135 0.95643,3.88159 0,3.67215 -1.98966,4.845 z m -1.71739,-0.72605 q 1.20776,0 1.76626,-1.01228 0.56548,-1.01229 0.56548,-3.10667 0,-2.11532 -0.57246,-3.10667 -0.56548,-0.99832 -1.74532,-0.99832 -2.35269,0 -2.35269,4.10499 0,4.11895 2.33873,4.11895 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.29764557px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4752"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 153.52184,338.22778 h -7.13486 v -1.01228 l 5.53615,-8.03545 h -5.38954 v -1.15889 h 6.84862 v 1.01229 l -5.53615,8.03544 h 5.67578 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.29764557px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4754"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 165.89584,331.19066 h 1.23569 l 1.01228,3.63724 q 0.42586,1.5289 0.50266,2.14325 0.014,-0.37 0.45378,-4.3214 l 0.48869,-4.62859 h 1.18681 l -1.30549,10.20662 h -1.32645 l -1.17285,-4.04913 q -0.27925,-0.96342 -0.46076,-1.96872 -0.2234,1.20776 -0.45379,1.98268 l -1.08908,4.03517 h -1.32644 l -1.4172,-10.20662 h 1.18682 l 0.61435,4.62859 q 0.16057,1.2287 0.27925,2.63892 0.11869,1.41021 0.11869,1.68248 0.16755,-1.05417 0.48868,-2.17815 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.29764557px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4756"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 183.04504,338.36741 q -3.71404,0 -3.71404,-5.27086 0,-5.23596 3.728,-5.23596 1.78721,0 2.73666,1.36833 0.95643,1.36135 0.95643,3.88159 0,2.52024 -0.96341,3.88857 -0.96342,1.36833 -2.74364,1.36833 z m 0,-1.13795 q 1.20776,0 1.76626,-1.01228 0.56548,-1.01229 0.56548,-3.10667 0,-2.11532 -0.57246,-3.10667 -0.56548,-0.99832 -1.74532,-0.99832 -2.35269,0 -2.35269,4.10499 0,4.11895 2.33873,4.11895 z m -1.31248,-11.81231 q 0.6702,0 0.6702,0.71209 0,0.71907 -0.6702,0.71907 -0.6702,0 -0.6702,-0.71907 0,-0.71209 0.6702,-0.71209 z m 2.61798,0 q 0.6702,0 0.6702,0.71209 0,0.71907 -0.6702,0.71907 -0.67021,0 -0.67021,-0.71907 0,-0.71209 0.67021,-0.71209 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.29764557px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4758"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 196.90605,338.22778 v -10.20662 h 1.3055 v 9.04773 h 4.4331 v 1.15889 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.29764557px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4760"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 214.81621,338.22778 h -1.29852 v -10.20662 h 5.87125 v 1.14493 h -4.57273 v 3.60234 h 4.30744 v 1.14493 h -4.30744 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.29764557px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4762"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 230.87632,334.25544 v 3.97234 h -1.29852 v -10.20662 h 2.82044 q 3.58837,0 3.58837,2.98799 0,1.5289 -0.9704,2.38759 -0.96341,0.8587 -2.80647,0.8587 z m 0,-1.10304 h 1.18682 q 1.38229,0 1.9757,-0.50265 0.60038,-0.50265 0.60038,-1.57079 0,-1.94777 -2.35967,-1.94777 h -1.40323 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.29764557px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4764"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       aria-label="ZWEINSIEBEN"
+       style="font-style:normal;font-weight:normal;font-size:14.26466274px;line-height:8.91541386px;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;display:inline;fill:#0000ff;fill-opacity:1;stroke:#0000ff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="text25421">
+      <path
+         d="m 71.061352,354.88171 h -7.118191 v -1.00992 l 5.523215,-8.01667 h -5.376951 v -1.15618 h 6.832628 v 1.00992 l -5.523215,8.01667 h 5.662514 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26424313px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4767"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 83.425049,347.86103 h 1.232799 l 1.009919,3.62875 q 0.424863,1.52532 0.501477,2.13824 0.01393,-0.36914 0.452723,-4.31131 l 0.487547,-4.61777 h 1.184044 l -1.302448,10.18277 h -1.323343 l -1.170114,-4.03967 q -0.278598,-0.96117 -0.459687,-1.96412 -0.222879,1.20493 -0.452723,1.97805 l -1.086534,4.02574 h -1.323343 l -1.413887,-10.18277 h 1.184044 l 0.612916,4.61777 q 0.160194,1.22583 0.278599,2.63275 0.118404,1.40693 0.118404,1.67856 0.167159,-1.05171 0.487548,-2.17307 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26424313px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4769"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 103.63826,354.88171 h -5.8645 v -10.18277 h 5.8645 v 1.14225 h -4.569017 v 3.14817 h 4.297387 v 1.12832 h -4.297387 v 3.62178 h 4.569017 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26424313px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4771"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 119.7491,354.88171 h -5.40481 v -0.85669 l 2.05467,-0.1393 v -8.19079 l -2.05467,-0.1393 v -0.85669 h 5.40481 v 0.85669 l -2.0477,0.1393 v 8.19079 l 2.0477,0.1393 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26424313px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4773"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 136.89773,354.88171 h -1.49747 l -4.03967,-8.4276 h -0.0557 q 0.12537,1.92929 0.12537,2.90439 v 5.52321 h -1.19798 v -10.18277 h 1.48354 l 4.02575,8.38581 h 0.0418 q -0.0975,-2.11038 -0.0975,-2.81384 v -5.57197 h 1.2119 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26424313px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4775"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 146.78886,354.54043 v -1.23976 q 1.46961,0.59898 2.8835,0.59898 2.43773,0 2.43773,-1.67159 0,-0.72435 -0.49451,-1.11439 -0.48755,-0.39004 -1.98501,-0.92634 -1.44872,-0.50844 -2.08253,-1.2119 -0.62685,-0.71043 -0.62685,-1.83875 0,-1.21191 0.89152,-1.89447 0.89848,-0.68954 2.45863,-0.68954 1.59498,0 2.89743,0.54327 l -0.44576,1.14226 q -1.34424,-0.54327 -2.50739,-0.54327 -2.04073,0 -2.04073,1.45568 0,0.71042 0.45272,1.14225 0.45969,0.43183 1.88751,0.92634 1.71338,0.61292 2.2845,1.26762 0.5781,0.64774 0.5781,1.67159 0,1.33728 -0.96813,2.10342 -0.96117,0.75918 -2.73723,0.75918 -1.84572,0 -2.8835,-0.48058 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26424313px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4777"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 169.29354,354.88171 h -5.40481 v -0.85669 l 2.05467,-0.1393 v -8.19079 l -2.05467,-0.1393 v -0.85669 h 5.40481 v 0.85669 l -2.04769,0.1393 v 8.19079 l 2.04769,0.1393 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26424313px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4779"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 186.21233,354.88171 h -5.8645 v -10.18277 h 5.8645 v 1.14225 h -4.56902 v 3.14817 h 4.29739 v 1.12832 h -4.29739 v 3.62178 h 4.56902 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26424313px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4781"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 196.29152,344.69894 h 3.06458 q 1.9084,0 2.76509,0.61292 0.86366,0.60595 0.86366,1.96411 0,0.89152 -0.55023,1.48354 -0.54327,0.59202 -1.47658,0.71739 v 0.0697 q 2.31237,0.37611 2.31237,2.38202 0,1.37906 -0.89151,2.1661 -0.88455,0.78704 -2.41685,0.78704 h -3.67053 z m 1.30245,4.31828 h 1.97805 q 1.08653,0 1.58104,-0.38308 0.50148,-0.38307 0.50148,-1.26762 0,-0.8358 -0.5363,-1.19797 -0.52934,-0.36218 -1.68552,-0.36218 h -1.83875 z m 0,1.08653 v 3.6775 h 2.13824 q 2.1661,0 2.1661,-1.9084 0,-1.7691 -2.25664,-1.7691 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26424313px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4783"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 219.24196,354.88171 h -5.8645 v -10.18277 h 5.8645 v 1.14225 h -4.56901 v 3.14817 h 4.29738 v 1.12832 h -4.29738 v 3.62178 h 4.56901 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26424313px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4785"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 235.98661,354.88171 h -1.49747 l -4.03968,-8.4276 h -0.0557 q 0.12537,1.92929 0.12537,2.90439 v 5.52321 h -1.19797 v -10.18277 h 1.48353 l 4.02575,8.38581 h 0.0418 q -0.0975,-2.11038 -0.0975,-2.81384 v -5.57197 h 1.21191 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.26424313px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4787"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       aria-label="KDREIRHFÜNF"
+       style="font-style:normal;font-weight:normal;font-size:14.39045715px;line-height:8.99403572px;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;display:inline;fill:#0000ff;fill-opacity:1;stroke:#0000ff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="text25424">
+      <path
+         d="M 70.878217,371.78149 H 69.39565 l -3.161873,-4.90441 -0.983693,0.80101 v 4.1034 h -1.306908 v -10.27257 h 1.306908 v 5.13629 l 0.850192,-1.18043 3.182952,-3.95586 h 1.468514 l -3.660746,4.47581 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39003372px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4790"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 79.99941,371.78149 v -10.27257 h 2.403023 q 2.227364,0 3.464007,1.32799 1.24367,1.32798 1.24367,3.70993 0,2.53652 -1.285828,3.88559 -1.285828,1.34906 -3.709931,1.34906 z m 1.313934,-9.15537 v 8.03115 h 0.674532 q 3.738036,0 3.738036,-4.06827 0,-3.96288 -3.464007,-3.96288 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39003372px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4792"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 98.261928,367.53756 v 4.24393 h -1.313934 v -10.27257 h 2.508419 q 3.653717,0 3.653717,2.91595 0,2.01657 -2.03062,2.75434 l 2.78947,4.60228 h -1.53878 l -2.45923,-4.24393 z m 0,-1.11017 h 1.152327 q 1.201515,0 1.770645,-0.46374 0.56914,-0.46374 0.56914,-1.47554 0,-0.99072 -0.56211,-1.42636 -0.56211,-0.43563 -1.812807,-0.43563 h -1.117195 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39003372px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4794"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 119.67227,371.78149 h -5.91622 v -10.27257 h 5.91622 v 1.15233 h -4.60931 v 3.17592 h 4.33528 v 1.13828 h -4.33528 v 3.65372 h 4.60931 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39003372px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4796"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 135.85497,371.78149 h -5.45247 v -0.86424 l 2.07278,-0.14053 v -8.26303 l -2.07278,-0.14052 v -0.86425 h 5.45247 v 0.86425 l -2.06575,0.14052 v 8.26303 l 2.06575,0.14053 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39003372px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4798"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 148.03265,367.53756 v 4.24393 h -1.31394 v -10.27257 h 2.50842 q 3.65372,0 3.65372,2.91595 0,2.01657 -2.03062,2.75434 l 2.78947,4.60228 h -1.53878 l -2.45923,-4.24393 z m 0,-1.11017 h 1.15232 q 1.20151,0 1.77065,-0.46374 0.56914,-0.46374 0.56914,-1.47554 0,-0.99072 -0.56211,-1.42636 -0.56211,-0.43563 -1.81281,-0.43563 h -1.11719 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39003372px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4800"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 169.68891,371.78149 h -1.31394 v -4.79199 h -4.11043 v 4.79199 h -1.31393 v -10.27257 h 1.31393 v 4.32825 h 4.11043 v -4.32825 h 1.31394 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39003372px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4802"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 181.61363,371.78149 h -1.30691 v -10.27257 h 5.90919 v 1.15233 h -4.60228 v 3.62561 h 4.33528 v 1.15233 h -4.33528 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39003372px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4804"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 202.93965,361.49487 v 6.66101 q 0,1.82686 -0.88533,2.7965 -0.88532,0.96964 -2.59976,0.96964 -3.39374,0 -3.39374,-3.79425 v -6.61885 h 1.3069 v 6.54859 q 0,2.71921 2.1571,2.71921 2.07279,0 2.10792,-2.73326 v -6.54859 z m -4.74984,-2.60679 q 0.67453,0 0.67453,0.71669 0,0.72372 -0.67453,0.72372 -0.67453,0 -0.67453,-0.72372 0,-0.71669 0.67453,-0.71669 z m 2.63489,0 q 0.67454,0 0.67454,0.71669 0,0.72372 -0.67454,0.72372 -0.67453,0 -0.67453,-0.72372 0,-0.71669 0.67453,-0.71669 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39003372px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4806"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 219.44557,371.78149 h -1.51067 l -4.07531,-8.50192 h -0.0562 q 0.12648,1.94631 0.12648,2.93 v 5.57192 h -1.20854 v -10.27257 h 1.49662 l 4.06125,8.45977 h 0.0422 q -0.0984,-2.129 -0.0984,-2.83866 v -5.62111 h 1.22259 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39003372px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4808"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 231.38434,371.78149 h -1.3069 v -10.27257 h 5.90919 v 1.15233 h -4.60229 v 3.62561 h 4.33528 v 1.15233 h -4.33528 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.39003372px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4810"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       aria-label="ELFNEUNVIER"
+       style="font-style:normal;font-weight:normal;font-size:14.3034668px;line-height:8.93966675px;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;display:inline;fill:#0000ff;fill-opacity:1;stroke:#0000ff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="text25427">
+      <path
+         d="m 69.823641,388.26633 h -5.880452 v -10.21048 h 5.880452 v 1.14536 h -4.581445 v 3.15673 h 4.309072 v 1.13139 h -4.309072 v 3.63164 h 4.581445 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.30304623px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4813"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 80.593012,388.26633 v -10.21048 h 1.305991 v 9.05115 h 4.434782 v 1.15933 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.30304623px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4815"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 98.506922,388.26633 h -1.299007 v -10.21048 h 5.873465 v 1.14536 h -4.574458 v 3.6037 h 4.309068 v 1.14536 h -4.309068 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.30304623px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4817"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 119.66835,388.26633 h -1.50154 l -4.05067,-8.45053 h -0.0559 q 0.12571,1.93454 0.12571,2.91229 v 5.53824 h -1.20123 v -10.21048 h 1.48757 l 4.0367,8.40863 h 0.0419 q -0.0978,-2.11613 -0.0978,-2.8215 v -5.58713 h 1.2152 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.30304623px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4819"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 135.97596,388.26633 h -5.88045 v -10.21048 h 5.88045 v 1.14536 h -4.58144 v 3.15673 h 4.30907 v 1.13139 h -4.30907 v 3.63164 h 4.58144 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.30304623px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4821"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 152.82832,378.04188 v 6.62075 q 0,1.81582 -0.87997,2.7796 -0.87997,0.96378 -2.58405,0.96378 -3.37322,0 -3.37322,-3.77132 v -6.57884 h 1.299 v 6.509 q 0,2.70278 2.14406,2.70278 2.06026,0 2.09518,-2.71674 v -6.50901 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.30304623px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4823"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 169.2826,388.26633 h -1.50155 l -4.05066,-8.45053 h -0.0559 q 0.12571,1.93454 0.12571,2.91229 v 5.53824 h -1.20124 v -10.21048 h 1.48758 l 4.0367,8.40863 h 0.0419 q -0.0978,-2.11613 -0.0978,-2.8215 v -5.58713 h 1.21521 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.30304623px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4825"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 185.1572,378.05585 h 1.3898 l -3.41513,10.21048 h -1.30599 l -3.40117,-10.21048 h 1.36885 l 2.06025,6.47409 q 0.28634,0.88695 0.61459,2.33262 0.2165,-1.01267 0.6495,-2.37453 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.30304623px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4827"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 201.72322,388.26633 h -5.41952 v -0.85902 l 2.06026,-0.13968 v -8.21308 l -2.06026,-0.13968 v -0.85902 h 5.41952 v 0.85902 l -2.05327,0.13968 v 8.21308 l 2.05327,0.13968 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.30304623px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4829"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 218.66637,388.26633 h -5.88045 v -10.21048 h 5.88045 v 1.14536 h -4.58145 v 3.15673 h 4.30908 v 1.13139 h -4.30908 v 3.63164 h 4.58145 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.30304623px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4831"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 230.41349,384.04805 v 4.21828 h -1.30599 v -10.21048 h 2.49326 q 3.63163,0 3.63163,2.89832 0,2.00439 -2.01835,2.7377 l 2.77261,4.57446 h -1.52947 l -2.44437,-4.21828 z m 0,-1.10346 h 1.14536 q 1.19425,0 1.75995,-0.46094 0.5657,-0.46094 0.5657,-1.46662 0,-0.98473 -0.55872,-1.41773 -0.55871,-0.43301 -1.80185,-0.43301 h -1.11044 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.30304623px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4833"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       aria-label="WACHTZEHNRS"
+       style="font-style:normal;font-weight:normal;font-size:14.16326809px;line-height:8.8520422px;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;display:inline;fill:#0000ff;fill-opacity:1;stroke:#0000ff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="text25430">
+      <path
+         d="m 67.051529,397.93092 h 1.224036 l 1.002741,3.60296 q 0.421843,1.51448 0.497913,2.12304 0.01383,-0.36652 0.449504,-4.28067 l 0.484082,-4.58494 h 1.175627 l -1.29319,10.11039 h -1.313936 l -1.161796,-4.01096 q -0.276619,-0.95433 -0.45642,-1.95016 -0.221295,1.19637 -0.449505,1.96399 l -1.078811,3.99713 H 64.817838 L 63.414,394.79131 h 1.175628 l 0.60856,4.58494 q 0.159055,1.21712 0.276618,2.61405 0.117563,1.39692 0.117563,1.66662 0.16597,-1.04423 0.484081,-2.15762 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.16285133px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4836"
+         inkscape:connector-curvature="0" />
+      <path
+         d="M 86.797304,404.9017 85.801478,401.769 H 82.40599 l -1.009657,3.1327 h -1.313936 l 3.340165,-10.15188 h 1.348513 l 3.353996,10.15188 z m -1.362345,-4.27375 -0.919755,-2.93215 q -0.269703,-0.85752 -0.428759,-1.56289 -0.138309,0.68463 -0.318111,1.26552 l -0.995825,3.22952 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.16285133px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4838"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 104.08118,403.5117 v 1.1203 q -1.00966,0.40801 -2.47574,0.40801 -2.136873,0 -3.271007,-1.35543 -1.134135,-1.35543 -1.134135,-3.85191 0,-2.39274 1.237867,-3.78966 1.237866,-1.39693 3.381655,-1.39693 1.5214,0 2.64862,0.59473 l -0.5394,1.07881 q -1.06498,-0.5394 -2.10922,-0.5394 -1.48682,0 -2.371999,1.09956 -0.885178,1.09264 -0.885178,2.96673 0,1.98473 0.829854,3.02896 0.829853,1.03732 2.427323,1.03732 0.89901,0 2.26136,-0.40109 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.16285133px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4840"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 120.32773,404.9017 h -1.29319 v -4.71634 H 114.989 v 4.71634 h -1.29319 v -10.11039 h 1.29319 v 4.25992 h 4.04554 v -4.25992 h 1.29319 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.16285133px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4842"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 134.10547,404.9017 h -1.29319 v -8.97626 h -2.89066 v -1.13413 h 7.06759 v 1.13413 h -2.88374 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.16285133px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4844"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 153.44323,404.9017 h -7.0676 v -1.00274 l 5.48396,-7.95969 h -5.33873 v -1.14796 h 6.78406 v 1.00274 l -5.48396,7.95969 h 5.62227 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.16285133px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4846"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 169.44774,404.9017 h -5.82281 v -10.11039 h 5.82281 v 1.13413 h -4.53654 v 3.12579 h 4.26684 v 1.1203 h -4.26684 v 3.59604 h 4.53654 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.16285133px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4848"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 186.1438,404.9017 h -1.29319 v -4.71634 h -4.04554 v 4.71634 h -1.29319 v -10.11039 h 1.29319 v 4.25992 h 4.04554 v -4.25992 h 1.29319 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.16285133px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4850"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 202.58399,404.9017 h -1.48683 l -4.01096,-8.3677 h -0.0553 q 0.12448,1.91558 0.12448,2.88375 v 5.48395 h -1.18946 v -10.11039 h 1.47299 l 3.99713,8.32621 h 0.0415 q -0.0968,-2.09539 -0.0968,-2.79385 v -5.53236 h 1.20329 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.16285133px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4852"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 214.0658,400.72477 v 4.17693 h -1.29319 v -10.11039 h 2.46882 q 3.59603,0 3.59603,2.86991 0,1.98474 -1.99856,2.71086 l 2.74543,4.52962 h -1.51448 l -2.42041,-4.17693 z m 0,-1.09264 h 1.13413 q 1.18255,0 1.7427,-0.45642 0.56015,-0.45642 0.56015,-1.45225 0,-0.97508 -0.55323,-1.40384 -0.55324,-0.42875 -1.78419,-0.42875 h -1.09956 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.16285133px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4854"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 228.91542,404.56285 v -1.23096 q 1.45917,0.59473 2.863,0.59473 2.42041,0 2.42041,-1.65971 0,-0.7192 -0.49099,-1.10647 -0.48409,-0.38726 -1.97091,-0.91975 -1.43841,-0.50483 -2.06772,-1.20329 -0.62239,-0.70538 -0.62239,-1.82568 0,-1.20329 0.88518,-1.88101 0.89209,-0.68463 2.44115,-0.68463 1.58364,0 2.87683,0.53941 l -0.44259,1.13413 q -1.33468,-0.5394 -2.48956,-0.5394 -2.02623,0 -2.02623,1.44533 0,0.70537 0.4495,1.13413 0.45642,0.42876 1.87409,0.91976 1.70121,0.60856 2.26827,1.25861 0.57399,0.64314 0.57399,1.65971 0,1.32777 -0.96125,2.08847 -0.95434,0.75378 -2.71778,0.75378 -1.83259,0 -2.863,-0.47716 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.16285133px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4856"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       aria-label="BSECHSFMUHR"
+       style="font-style:normal;font-weight:normal;font-size:14.21538544px;line-height:8.8846159px;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;display:inline;fill:#0000ff;fill-opacity:1;stroke:#0000ff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="text25433">
+      <path
+         d="m 63.943179,411.39159 h 3.053997 q 1.901807,0 2.755538,0.61079 0.860672,0.60386 0.860672,1.95734 0,0.88843 -0.548332,1.47841 -0.54139,0.58998 -1.471471,0.71491 v 0.0694 q 2.30438,0.37481 2.30438,2.37379 0,1.3743 -0.888436,2.15862 -0.881494,0.78432 -2.408493,0.78432 h -3.657855 z m 1.297948,4.30335 h 1.971217 q 1.08278,0 1.575584,-0.38174 0.499745,-0.38175 0.499745,-1.26325 0,-0.83291 -0.534449,-1.19383 -0.527509,-0.36093 -1.679698,-0.36093 h -1.832399 z m 0,1.08279 v 3.66479 h 2.130857 q 2.158621,0 2.158621,-1.90181 0,-1.76298 -2.248852,-1.76298 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.21496773px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4859"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 80.470092,421.19908 v -1.23548 q 1.46453,0.59692 2.873533,0.59692 2.429316,0 2.429316,-1.66582 0,-0.72185 -0.492804,-1.11054 -0.485863,-0.38869 -1.978157,-0.92314 -1.443708,-0.50669 -2.07533,-1.20772 -0.624681,-0.70797 -0.624681,-1.8324 0,-1.20772 0.888435,-1.88792 0.895377,-0.68715 2.450139,-0.68715 1.589466,0 2.887415,0.54139 l -0.444218,1.1383 q -1.339594,-0.54139 -2.498724,-0.54139 -2.033685,0 -2.033685,1.45065 0,0.70798 0.451159,1.13831 0.4581,0.43034 1.880984,0.92314 1.707462,0.6108 2.276616,1.26325 0.576095,0.6455 0.576095,1.66581 0,1.33266 -0.964785,2.09615 -0.957845,0.75656 -2.727775,0.75656 -1.839339,0 -2.873533,-0.47892 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.21496773px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4861"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 103.32711,421.53918 h -5.844242 v -10.14759 h 5.844242 v 1.1383 h -4.553234 v 3.13729 h 4.282534 v 1.12443 h -4.282534 v 3.60927 h 4.553234 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.21496773px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4863"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 120.26353,420.14406 v 1.12443 q -1.01337,0.40951 -2.48484,0.40951 -2.14474,0 -3.28305,-1.36041 -1.1383,-1.36042 -1.1383,-3.86609 0,-2.40155 1.24242,-3.80361 1.24242,-1.40206 3.3941,-1.40206 1.527,0 2.65836,0.59691 l -0.54139,1.08278 q -1.06889,-0.54139 -2.11697,-0.54139 -1.4923,0 -2.38073,1.10361 -0.88844,1.09666 -0.88844,2.97765 0,1.99203 0.83291,3.04011 0.83291,1.04114 2.43626,1.04114 0.90232,0 2.26967,-0.40258 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.21496773px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4865"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 136.54057,421.53918 h -1.29794 v -4.73369 h -4.06043 v 4.73369 h -1.29795 v -10.14759 h 1.29795 v 4.27559 h 4.06043 v -4.27559 h 1.29794 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.21496773px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4867"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 146.41116,421.19908 v -1.23548 q 1.46453,0.59692 2.87354,0.59692 2.42931,0 2.42931,-1.66582 0,-0.72185 -0.4928,-1.11054 -0.48587,-0.38869 -1.97816,-0.92314 -1.44371,-0.50669 -2.07533,-1.20772 -0.62468,-0.70797 -0.62468,-1.8324 0,-1.20772 0.88843,-1.88792 0.89538,-0.68715 2.45014,-0.68715 1.58947,0 2.88742,0.54139 l -0.44422,1.1383 q -1.33959,-0.54139 -2.49872,-0.54139 -2.03369,0 -2.03369,1.45065 0,0.70798 0.45116,1.13831 0.4581,0.43034 1.88099,0.92314 1.70746,0.6108 2.27661,1.26325 0.5761,0.6455 0.5761,1.66581 0,1.33266 -0.96479,2.09615 -0.95784,0.75656 -2.72777,0.75656 -1.83934,0 -2.87354,-0.47892 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.21496773px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4869"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 164.90235,421.53918 h -1.29101 v -10.14759 h 5.8373 v 1.1383 h -4.54629 v 3.58151 h 4.28254 v 1.13831 h -4.28254 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.21496773px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4871"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 182.09559,421.53918 -1.92957,-8.88435 h -0.0555 q 0.12494,1.84628 0.12494,2.81801 v 6.06634 h -1.04808 v -10.14759 h 1.71441 l 1.72134,8.27355 h 0.0416 l 1.73523,-8.27355 h 1.74911 v 10.14759 h -1.06196 v -6.15658 q 0,-0.70797 0.0972,-2.71389 h -0.0555 l -1.96427,8.87047 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.21496773px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4873"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 202.55105,411.3777 v 6.57998 q 0,1.80463 -0.87455,2.76248 -0.87455,0.95784 -2.56813,0.95784 -3.35246,0 -3.35246,-3.74808 v -6.53833 h 1.29101 v 6.46892 q 0,2.68613 2.13086,2.68613 2.04756,0 2.08227,-2.70002 v -6.46892 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.21496773px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4875"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 218.96692,421.53918 h -1.29795 v -4.73369 h -4.06043 v 4.73369 h -1.29794 v -10.14759 h 1.29794 v 4.27559 h 4.06043 v -4.27559 h 1.29795 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.21496773px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4877"
+         inkscape:connector-curvature="0" />
+      <path
+         d="m 230.44779,417.34688 v 4.1923 h -1.29795 v -10.14759 h 2.4779 q 3.60927,0 3.60927,2.88047 0,1.99204 -2.00592,2.72083 l 2.75554,4.54629 h -1.52006 l -2.42931,-4.1923 z m 0,-1.09666 h 1.13831 q 1.18689,0 1.74911,-0.4581 0.56221,-0.4581 0.56221,-1.45759 0,-0.97867 -0.55527,-1.40901 -0.55528,-0.43033 -1.79076,-0.43033 h -1.1036 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.21496773px;font-family:'Droid Sans Mono';-inkscape-font-specification:'Droid Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:7.96184015px;writing-mode:lr-tb;text-anchor:start;fill:#0000ff;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="path4879"
+         inkscape:connector-curvature="0" />
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer5"
+     inkscape:label="Minuten">
+    <g
+       id="g5040"
+       transform="translate(4.4360882,-14.598602)">
+      <rect
+         y="272.5986"
+         x="89.52993"
+         height="2"
+         width="12"
+         id="rect4978"
+         style="opacity:1;fill:#0000ff;fill-opacity:0.99607843;stroke:#0000ff;stroke-width:0.09999998;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <rect
+         y="272.2626"
+         x="156.19661"
+         height="2"
+         width="12"
+         id="rect4978-0"
+         style="opacity:1;fill:#0000ff;fill-opacity:0.99607843;stroke:#0000ff;stroke-width:0.09999999;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <rect
+         y="272.5986"
+         x="122.86327"
+         height="2"
+         width="12"
+         id="rect4978-4"
+         style="opacity:1;fill:#0000ff;fill-opacity:0.99607843;stroke:#0000ff;stroke-width:0.09999999;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <rect
+         y="272.4306"
+         x="189.52994"
+         height="2"
+         width="12"
+         id="rect4978-6"
+         style="opacity:1;fill:#0000ff;fill-opacity:0.99607843;stroke:#0000ff;stroke-width:0.09999999;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <rect
+       style="opacity:1;fill:none;fill-opacity:0.99607843;stroke:#0000ff;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect5042"
+       width="300"
+       height="300"
+       x="3.5527137e-015"
+       y="-5.6843419e-014" />
+  </g>
+</svg>

@@ -24,9 +24,9 @@ It runs on an ESP32 with the ESP-IDF framework and uses the time and `esp32_rmt_
 - 180x addressable RGBW LEDs (WS2812 timing, GRB color order)
 - Glue, wires and solder
 
-## Maschines needed: (All files are attached in ZIP Package)
+## Maschines needed
 
-- Laser engraver
+- Laser engraver (see files in [`laser`](laser/) folder)
 
 ## Installation
 
